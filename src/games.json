@@ -1,0 +1,26 @@
+[
+  {
+    "id": "2048",
+    "title": "2048",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/2048_logo.svg/512px-2048_logo.svg.png",
+    "iframeUrl": "https://play2048.co/"
+  },
+  {
+    "id": "flappy-bird",
+    "title": "Flappy Bird",
+    "image": "https://upload.wikimedia.org/wikipedia/en/0/0a/Flappy_Bird_icon.png",
+    "iframeUrl": "https://flappybird.io/"
+  },
+  {
+    "id": "pac-man",
+    "title": "Pac-Man",
+    "image": "https://upload.wikimedia.org/wikipedia/en/5/59/Pac-man.png",
+    "iframeUrl": "https://freepacman.org/"
+  },
+  {
+    "id": "tetris",
+    "title": "Tetris",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Tetris_Logo.svg/512px-Tetris_Logo.svg.png",
+    "iframeUrl": "https://tetris.com/play-tetris"
+  }
+]
